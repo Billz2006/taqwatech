@@ -22,7 +22,6 @@ $halaman_sekarang = basename($_GET['p'] ?? parse_url($_SERVER['REQUEST_URI'], PH
       <span class="navbar-toggler-icon" aria-hidden="true"></span>
     </button>
     <a class="navbar-brand" href="dashboard.php">Takwatech</a>
-    <button type="button" id="tombolTema" class="tombol-tema" title="Ganti tema">🌓 Auto</button>
     <dialog class="drawer drawer-end" tabindex="-1" id="navbarTogglerDemo03" aria-labelledby="navbarTogglerDemo03Label">
       <div class="drawer-header">
         <h5 class="drawer-title" id="navbarTogglerDemo03Label">Menu</h5>
@@ -36,6 +35,15 @@ $halaman_sekarang = basename($_GET['p'] ?? parse_url($_SERVER['REQUEST_URI'], PH
           </li>
           <?php } ?>
         </ul>
+
+        <!-- Tombol tema bulat (diatur oleh asset/js/tema-mode.js) -->
+        <div class="pengaturan-tema">
+          <span>Tema</span>
+          <div class="baris-tema">
+            <button type="button" id="tombolTema" class="tombol-bulat" aria-label="Ganti tema">☀️</button>
+            <small class="label-tema" id="labelTema">Mode terang</small>
+          </div>
+        </div>
       </div>
     </dialog>
   </div>

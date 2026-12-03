@@ -1,9 +1,9 @@
 /* =====================================================
    tema.css  -  gaya tambahan untuk semua halaman (dipakai bersama Bootstrap). Isi:
-   1. Warna terang   2. Warna gelap     3. Navbar & tombol tema
+   1. Warna terang   2. Warna gelap     3. Navbar & menu tema
    4. Halaman umum   5. Quote           6. Catatan
    7. Target         8. Tasbih          9. Kalender
-   10. Al-Qur'an
+   10. Al-Qur'an      11. Dashboard
    Semua warna memakai variabel, jadi mode terang/gelap cukup mengganti nilainya di bagian 1 & 2.
 ===================================================== */
 
@@ -57,7 +57,7 @@ html[data-tema="gelap"] {
     color-scheme: dark;
 }
 
-/* 3. NAVBAR & TOMBOL TEMA (navbar dipasang dari includes/navbar.php) */
+/* 3. NAVBAR & MENU TEMA (navbar dipasang dari includes/navbar.php) */
 
 .navbar.bg-1 {
     background: var(--navbar) !important;
@@ -68,34 +68,71 @@ html[data-tema="gelap"] {
     color: #ffffff !important;
 }
 
-.tombol-tema {
-    margin-left: auto;
-    margin-right: 12px;
-    background: rgba(255,255,255,.12);
-    color: #ffffff;
-    border: 1px solid rgba(255,255,255,.35);
-    border-radius: 10px;
-    padding: 6px 12px;
-    font: inherit;
-    font-size: 13px;
+.pengaturan-tema {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid var(--garis);
+}
+
+.pengaturan-tema span {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--abu);
+}
+
+.baris-tema {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.tombol-bulat {
+    flex: none;
+    width: 48px;
+    height: 48px;
+    border: 2px solid var(--aksen-muda);
+    border-radius: 50%;
+    background: var(--lembut);
+    box-shadow: 0 2px 8px var(--bayangan);
+    font-size: 22px;
+    line-height: 1;
     cursor: pointer;
+    transition: transform .2s ease, background .2s ease;
 }
 
-.tombol-tema:hover {
-    background: rgba(255,255,255,.22);
+.tombol-bulat:hover {
+    transform: scale(1.08);
 }
 
-.drawer {
-    background: var(--kartu);
+.tombol-bulat:active {
+    transform: rotate(25deg) scale(.92);
+}
+
+.label-tema {
+    color: var(--teks);
+}
+
+.drawer,
+.drawer-header,
+.drawer-body {
+    background: var(--kartu) !important;
+    color: var(--teks) !important;
+}
+
+.drawer-title {
     color: var(--teks);
 }
 
 .drawer .nav-link {
-    color: var(--teks);
+    color: var(--teks) !important;
 }
 
 .drawer .nav-link.active {
-    color: var(--judul);
+    color: var(--judul) !important;
     font-weight: 700;
 }
 
@@ -624,4 +661,130 @@ label {
     .quran-grid {
         grid-template-columns: 1fr;
     }
+}
+
+/* 11. DASHBOARD */
+
+:root {
+    --hero-1: #2C5EAD;
+    --hero-2: #1591DC;
+}
+
+html[data-tema="gelap"] {
+    --hero-1: #2F2FE4;
+    --hero-2: #162E93;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 28px;
+    margin-bottom: 24px;
+    border-radius: 22px;
+    color: #ffffff;
+    background: linear-gradient(135deg, var(--hero-1), var(--hero-2));
+}
+
+.hero h1 {
+    font-size: 28px;
+    color: #ffffff;
+    margin: 0 0 4px;
+}
+
+.hero p {
+    margin: 0;
+    color: rgba(255, 255, 255, .85);
+}
+
+.hero-hijriah {
+    text-align: right;
+}
+
+.hero-hijriah b {
+    display: block;
+    font-size: 24px;
+}
+
+.hero-hijriah .arab {
+    font-size: 26px;
+}
+
+@media (max-width: 520px) {
+    .hero-hijriah {
+        text-align: left;
+    }
+}
+
+.jadwal {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin: 14px 0;
+}
+
+.waktu {
+    text-align: center;
+    padding: 10px 4px;
+    border-radius: 12px;
+    background: var(--lembut);
+    color: var(--judul);
+}
+
+.waktu span {
+    display: block;
+    font-size: 12px;
+}
+
+.waktu b {
+    display: block;
+    font-size: 17px;
+}
+
+.waktu.berikut {
+    background: var(--utama);
+    color: #ffffff;
+}
+
+.info-berikut {
+    margin: 0;
+    font-size: 14px;
+    color: var(--abu);
+}
+
+.angka-progres {
+    font-size: 34px;
+    font-weight: 800;
+    color: var(--judul);
+}
+
+.ayat-harian {
+    font-size: 28px;
+    line-height: 2;
+    margin: 10px 0;
+    color: var(--teks);
+}
+
+.sumber-ayat {
+    font-size: 13px;
+    color: var(--abu);
+}
+
+.menu-cepat {
+    color: var(--teks);
+    text-align: center;
+    transition: transform .15s ease, background .15s ease;
+}
+
+.menu-cepat:hover {
+    background: var(--lembut);
+    color: var(--teks);
+    transform: translateY(-2px);
+}
+
+.menu-cepat .ikon {
+    font-size: 32px;
+    margin-bottom: 6px;
 }

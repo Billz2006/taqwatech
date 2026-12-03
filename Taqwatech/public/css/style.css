@@ -24,7 +24,7 @@ header, main, .footer {
 }
 
 
-.container {
+/* .container {
     max-width: 1000px;
     margin: auto;
     background-color: white;
@@ -33,7 +33,7 @@ header, main, .footer {
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
     margin: 20px;
     
-}
+} */
 
 h1 {
     text-align: center;

@@ -13,7 +13,7 @@ include __DIR__ . '/../includes/header.php';
             </div>
             <div class="hero-hijriah">
                 <b id="tanggalHijriah">...</b>
-                <span class="arab" id="bulanHijriahArab"></span>
+                <!-- <span class="arab" id="bulanHijriahArab"></span> -->
             </div>
         </section>
 

@@ -23,7 +23,7 @@ include __DIR__ . '/../includes/header.php';
             <div class="col">
                 <div class="card h-100">
                     <div class="card-body">
-                        <h4 class="card-title">🕌 Jadwal Sholat Hari Ini</h4>
+                        <h4 class="card-title"> Jadwal Sholat Hari Ini</h4>
                         <p class="card-text" id="kotaJadwal">Memuat jadwal...</p>
                         <div class="jadwal" id="jadwalSholat"></div>
                         <p class="info-berikut" id="infoBerikut"></p>
@@ -34,7 +34,7 @@ include __DIR__ . '/../includes/header.php';
             <!-- <div class="col">
                 <div class="card h-100">
                     <div class="card-body">
-                        <h4 class="card-title">✅ Progres Hari Ini</h4>
+                        <h4 class="card-title"> Progres Hari Ini</h4>
                         <div class="angka-progres" id="angkaProgres">- / -</div>
                         <p class="card-text" id="teksProgres">Memuat progres...</p>
                         <div class="progres"><i id="isiProgres"></i></div>
@@ -48,7 +48,7 @@ include __DIR__ . '/../includes/header.php';
         <!-- ===== 3. AYAT HARI INI =====
         <div class="card mb-4">
             <div class="card-body">
-                <h4 class="card-title">📖 Ayat Hari Ini</h4>
+                <h4 class="card-title"> Ayat Hari Ini</h4>
                 <div class="ayat-harian arab" id="ayatArab"></div>
                 <p class="card-text" id="ayatArti">Memuat ayat...</p>
                 <p class="sumber-ayat" id="ayatSumber"></p>
